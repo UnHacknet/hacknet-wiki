@@ -12,6 +12,20 @@
 
 ## 贡献须知
 
+我们对 Hacknet Wiki 中不同板块有不同严谨性要求，不遵守相关规则可能导致 Pull Request 被拒。希望你能理解。
+
+- 渐进式 Extension 教程：[FBIK.](https://github.com/fbikdot) 目前在板块持续工作。欢迎内容修复但新内容不一定会被通过。如果你执意要做，记得提前在 Issues 中创建待办。
+- 参考：需要附加在 [Unhacknet/OpenHacknet](https://github.com/UnHacknet/OpenHacknet)/ 下对应源码文件或段落的链接。格式参考现有文档。
+- 常见问题：没有主要要求，问题真实存在且言之有理即可。
+
+如果你使用 AI 生成内容，请在提交注释中记录你使用的 LLM 模型名称与 AI Agent 名称。例如：
+
+```
+docs: 完善 Action 参考
+
+co-written by deepseek-v4.1-flash-1214 via deepseek-harness
+````
+
 Awesome-hacknet 请前往 https://github.com/UnHacknet/awesome-hacknet。
 
 ### 开发
@@ -24,7 +38,6 @@ Markdown 没有格式化的要求，但是代码有。对非 Markdown 内容进�
 
 ### 文档内容
 
-- 内容简单清晰准确。如果是严肃内容（Extension-Tutorial 与 Reference），最好提供参考来源。
 - 使用标准 Markdown 与 VitePress 内置的 [Markdown 扩展](https://vitepress.dev/zh/guide/markdown)。格式不做要求，符合 Markdown 标准即可，别太乱就行。
 
 ### 工程
