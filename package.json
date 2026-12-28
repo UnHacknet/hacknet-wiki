@@ -10,10 +10,10 @@
   },
   "devDependencies": {
     "@catppuccin/vitepress": "^0.1.4",
-    "@shikijs/transformers": "^4.6.1",
+    "@shikijs/transformers": "^4.8.2",
     "oxfmt": "^0.63.0",
     "vitepress": "2.0.0-alpha.20",
-    "vitepress-plugin-llms": "^1.15.0"
+    "vitepress-plugin-llms": "^1.16.0"
   },
   "packageManager": "pnpm@11.22.0"
 }
